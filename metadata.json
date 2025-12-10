@@ -1,0 +1,7 @@
+{
+  "name": "校园活动通",
+  "description": "一个集活动发现、在线报名、二维码签到和成果展示于一体的综合校园活动管理系统。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
